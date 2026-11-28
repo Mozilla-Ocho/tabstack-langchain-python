@@ -195,9 +195,7 @@ omitting them keeps Tabstack's defaults.
 
 ```python
 # Render a JS-heavy SPA, fresh, from the UK:
-extract_page_content_tool.invoke(
-    {"url": url, "effort": "max", "nocache": True, "country": "GB"}
-)
+extract_page_content_tool.invoke({"url": url, "effort": "max", "nocache": True, "country": "GB"})
 ```
 
 ## Async
