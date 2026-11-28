@@ -13,7 +13,8 @@ permissions:
 jobs:
   test:
     name: Test Check
-    runs-on: ubuntu-latest
+    # ubuntu-latest (26.04) has no Python 3.9 build; 24.04 still does. Keep 3.9 in the matrix.
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
