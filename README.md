@@ -252,8 +252,8 @@ except TabstackToolError as err:
 
 Report a problem or request a feature in
 [tabstack-feedback](https://github.com/Mozilla-Ocho/tabstack-feedback/issues/new/choose). Include
-the package version and the `x-trace-id` from the failing response when relevant. Never paste API
-keys or personal data into an issue.
+the package version and the exact error message. Never paste API keys or personal data into an
+issue.
 
 ## Links
 
